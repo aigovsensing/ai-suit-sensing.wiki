@@ -1,6 +1,24 @@
 
 ### Todo
-
+*이메일 수신 리스트:
+```
+{
+  "_comment": "receiver의 이메일 주소는 회사 이메일의 경우에 회사 방화벽에서 이메일의 수신자체를 막거나, 스팸함으로 분류되는 경우가 많습니다.",
+  "smtp_host": "smtp.gmail.com",
+  "smtp_port": 587,
+  "sender": "leemgs@gmail.com",
+  "receivers": [
+    "geunsik.lim@gmail.com",
+    "geunsik.lim@samsung.com"
+  ],
+  "_comment_receivers_by_type": "리포트 종류별 '추가' 수신자입니다(합집합 방식). 위의 공통 'receivers'는 3종 모두 항상 수신하며, 각 종류(morning=조간, evening=석간, consolidated=통합정리)에 적은 주소가 여기에 추가로 합쳐집니다(중복 제거). 예: receivers=[A,B], morning=[C]이면 조간 수신자는 A,B,C.",
+  "receivers_by_type": {
+    "morning": ["dongwook.kang@samsung.com", "myeongyu.kim@samsung.com", "sunny.youm@samsung.com", "heesik.jeon@samsung.com"],
+    "evening": [],
+    "consolidated": []
+  }
+}
+```
 
 * 미션: 모니터링 하려는 소송 기사 및  법률 소송 사건들을 빠르고 정확하게 감지하기 위해 기존 검색 기능의 개선 방법을 소개 및 제안해줘. 
 ```bash
